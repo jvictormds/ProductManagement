@@ -10,7 +10,7 @@ Considerando um ticket médio de R$ 3 mil, o potencial era de cerca de **R$ 6,3 
 
 ## O desafio real: confiança
 
-O banco já tinha registrado perdas com fraude numa abertura de conta digital anterior. O problema não era técnico: era convencer Prevenção à Fraude de que dava para abrir conta pelo app com segurança.
+O banco já tinha perdido R$ 1,7 mi com fraudes numa abertura de conta digital anterior. O problema não era técnico: era convencer Prevenção à Fraude de que dava para abrir conta pelo app com segurança.
 
 ## Solução
 

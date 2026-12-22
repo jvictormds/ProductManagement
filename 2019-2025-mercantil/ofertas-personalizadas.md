@@ -19,6 +19,8 @@ Integramos o CRM interno ao aplicativo. O CRM vira o cérebro (define público, 
 | Pop-up | Chamar a atenção no momento certo |
 | Notificação push | Captar e recuperar clientes fora do app |
 
+![Variações da home com ofertas personalizadas por cliente e por campanha](imagens/ofertas-na-home.jpg)
+
 ## A decisão difícil
 
 Construir uma interface interna para o Marketing cadastrar campanhas encareceria e atrasaria a entrega. Negociamos com o Marketing o **cadastro manual por planilha** e lançamos sem a interface.

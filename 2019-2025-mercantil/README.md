@@ -2,7 +2,7 @@
 
 Fui do time de canais digitais do Banco Mercantil de 2019 a jan/2026: comecei em dados, nos indicadores da assistente virtual, e fui Product Owner do aplicativo de 2021 em diante.
 
-> Os números vêm das apresentações de cada case. Parte deles foi apresentada em percentuais ou de forma ilustrativa para proteger informações da empresa.
+> As telas são de ambiente de teste. Os números vêm das apresentações de cada case. Parte deles foi apresentada em percentuais ou de forma ilustrativa para proteger informações da empresa.
 
 ## Cases
 
@@ -38,3 +38,5 @@ A forma de medir a adesão mudou ao longo do tempo: de correntistas e não corre
 ## Assistente virtual (Mel)
 
 Antes do aplicativo, trabalhei na assistente virtual do banco: conteúdo e fluxos de atendimento, os primeiros painéis de desempenho e de transbordo para o atendimento humano, e a expansão da Mel do site para o app e o WhatsApp. O WhatsApp depois virou também canal de comunicação e de recuperação de clientes para o app.
+
+![Mel no app e comunicação do Mercantil no WhatsApp](imagens/mel-app-e-whatsapp.jpg)
