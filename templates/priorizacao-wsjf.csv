@@ -1,0 +1,4 @@
+iniciativa,valor_de_negocio,criticidade_de_tempo,reducao_de_risco_ou_oportunidade,custo_do_atraso,tamanho_do_trabalho,wsjf,observacoes
+"Exemplo: reduzir custo por interação de um agente",8,5,8,=B2+C2+D2,5,=E2/F2,"Valores na escala de Fibonacci (1, 2, 3, 5, 8, 13, 20)"
+"Exemplo: integração com novo canal de atendimento",13,8,3,=B3+C3+D3,13,=E3/F3,
+"Exemplo: painel de adoção para a liderança",5,3,5,=B4+C4+D4,3,=E4/F4,
